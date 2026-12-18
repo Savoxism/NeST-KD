@@ -1,6 +1,14 @@
 # NeST-KD
 
-Code to reproduce the NeST-KD and NeST-Lite rows of Tables 1, 3 and 4.
+Code for **Neighbor Co-Occurrence Alone Should Not Define Supervision in Embedding
+Distillation** (ICLR 2027).
+
+NeST-KD distills a teacher embedding model into a small student. Each update merges the
+teacher neighbourhoods of the sampled anchors into one shared pool, encodes every distinct
+text once, and matches the teacher's graded similarities within it. NeST-Lite caps the pool
+at 512 texts.
+
+This repository reproduces the NeST-KD and NeST-Lite rows of Tables 1, 3 and 4.
 
 ## Setup
 
@@ -55,3 +63,8 @@ the full sweep of 18 runs takes about 70 minutes.
 | Pool per update | NeST-KD: every anchor and its neighbours; NeST-Lite: at most 512 texts, all anchors kept |
 | Loss weights | neighbourhood 1.0, $\lambda_{\text{aux}} = 0.5$ |
 | Seeds | 42, 43, 44 |
+
+## License
+
+The code is released under the [MIT License](LICENSE). The datasets in `data/` come from
+their original sources and remain under their own licenses.
