@@ -37,8 +37,8 @@ $$
 
 **2. Match neighborhoods.** For each pooled text $j$, keep its teacher neighbors that are in the
 pool, $C_j = N(j) \cap P_B$. Every text with at least two of them is supervised, whether or not
-it was sampled as an anchor; call this set $R_B$. Teacher and student
-( $\alpha = T$ or $S$ ) share the temperature $\tau_j$:
+it was sampled as an anchor; call this set $R_B$. The teacher ($\alpha = T$) and the student
+($\alpha = S$) share the temperature $\tau_j$:
 
 $$
 P^{\alpha}_j(u) = \frac{\exp(s^{\alpha}_{ju} / \tau_j)}{\sum_{v \in C_j} \exp(s^{\alpha}_{jv} / \tau_j)}, \quad u \in C_j
