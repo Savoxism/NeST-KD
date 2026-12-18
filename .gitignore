@@ -1,0 +1,22 @@
+# Run outputs and caches
+outputs/
+models/
+cache/
+logs/
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# OS
+.DS_Store
+results/
+runs/
+
+# Data: only the 15K training corpus and the nine evaluation tasks are versioned
+data/training_set/*
+!data/training_set/15k_train.csv
+data/retrieval_test/
